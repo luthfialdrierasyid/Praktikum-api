@@ -1,0 +1,7 @@
+<footer class="bg-white text-center py-3 mt-auto" style="width: 100%;">
+    <div class="container my-auto">
+        <div class="copyright text-center my-auto">
+            <span>Copyright &copy; Your Website 2021</span>
+        </div>
+    </div>
+</footer>
